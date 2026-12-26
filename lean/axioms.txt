@@ -1,0 +1,17 @@
+#print axioms output — Σ-PAS Lean project
+Date: 2026-10-20 · Toolchain: leanprover/lean4:v4.36.0-rc1 · Re-verified 2026-10-23 (v1.2.4): AxiomsCheck.lean ships in this directory; re-run against the clean build recorded in build-log.txt, output identical.
+Command: lake env lean AxiomsCheck.lean, where AxiomsCheck.lean contains
+  import SigmaPAS
+  #print axioms SigmaPAS.lemma_7_1_supermartingale_convergence
+  #print axioms arrow_impossibility
+  #print axioms tietze_realize
+
+'SigmaPAS.lemma_7_1_supermartingale_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'arrow_impossibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tietze_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Reading: all three theorems depend only on Lean's three standard logical
+axioms (propext, Classical.choice, Quot.sound). No `sorryAx` appears, which
+is the load-bearing fact: no proof in this project is admitted via `sorry`.
+Earlier package drafts described Arrow as "zero axioms" — that was wrong;
+the correct statement is the standard three, as shown here.

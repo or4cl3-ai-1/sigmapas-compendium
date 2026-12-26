@@ -1,0 +1,230 @@
+{
+  "m": 4,
+  "n_scenarios": 16,
+  "n_stakeholders": 5,
+  "priorities": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ],
+  "diverse": [
+    {
+      "tau": -2.0,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.75,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.5,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.25,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.0,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -0.75,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -0.5,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -0.25,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": 0.0,
+      "measure": 0.1875,
+      "M_size": 3
+    },
+    {
+      "tau": 0.25,
+      "measure": 0.1875,
+      "M_size": 3
+    },
+    {
+      "tau": 0.5,
+      "measure": 0.4375,
+      "M_size": 7
+    },
+    {
+      "tau": 0.75,
+      "measure": 0.4375,
+      "M_size": 7
+    },
+    {
+      "tau": 1.0,
+      "measure": 0.6875,
+      "M_size": 11
+    },
+    {
+      "tau": 1.25,
+      "measure": 0.9375,
+      "M_size": 15
+    },
+    {
+      "tau": 1.5,
+      "measure": 0.9375,
+      "M_size": 15
+    },
+    {
+      "tau": 1.75,
+      "measure": 1.0,
+      "M_size": 16
+    },
+    {
+      "tau": 2.0,
+      "measure": 1.0,
+      "M_size": 16
+    },
+    {
+      "tau": 2.25,
+      "measure": 1.0,
+      "M_size": 16
+    },
+    {
+      "tau": 2.5,
+      "measure": 1.0,
+      "M_size": 16
+    },
+    {
+      "tau": 2.75,
+      "measure": 1.0,
+      "M_size": 16
+    },
+    {
+      "tau": 3.0,
+      "measure": 1.0,
+      "M_size": 16
+    }
+  ],
+  "homogeneous": [
+    {
+      "tau": -2.0,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.75,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.5,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.25,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -1.0,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -0.75,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -0.5,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": -0.25,
+      "measure": 0.0,
+      "M_size": 0
+    },
+    {
+      "tau": 0.0,
+      "measure": 0.0625,
+      "M_size": 1
+    },
+    {
+      "tau": 0.25,
+      "measure": 0.0625,
+      "M_size": 1
+    },
+    {
+      "tau": 0.5,
+      "measure": 0.0625,
+      "M_size": 1
+    },
+    {
+      "tau": 0.75,
+      "measure": 0.0625,
+      "M_size": 1
+    },
+    {
+      "tau": 1.0,
+      "measure": 0.3125,
+      "M_size": 5
+    },
+    {
+      "tau": 1.25,
+      "measure": 0.3125,
+      "M_size": 5
+    },
+    {
+      "tau": 1.5,
+      "measure": 0.3125,
+      "M_size": 5
+    },
+    {
+      "tau": 1.75,
+      "measure": 0.3125,
+      "M_size": 5
+    },
+    {
+      "tau": 2.0,
+      "measure": 0.6875,
+      "M_size": 11
+    },
+    {
+      "tau": 2.25,
+      "measure": 0.6875,
+      "M_size": 11
+    },
+    {
+      "tau": 2.5,
+      "measure": 0.6875,
+      "M_size": 11
+    },
+    {
+      "tau": 2.75,
+      "measure": 0.6875,
+      "M_size": 11
+    },
+    {
+      "tau": 3.0,
+      "measure": 0.6875,
+      "M_size": 11
+    }
+  ],
+  "predictions_passed": {
+    "P1_diverse_non_trivial": true,
+    "P2_homogeneous_trivial": false
+  }
+}

@@ -1,0 +1,11 @@
+MAREF-style (reimplemented) vs Exact Gate — step-level decision comparison
+Identical proposal streams replayed to both gates (check_maref_vs_exact.py)
+
+{'seed': 42, 'diverged_at': None, 'agree': 2000, 'n_steps': 2000, 'n_changed_proposals': 1656, 'maref_accept_changed': 0, 'exact_accept_changed': 0, 'both_accept_nochg': 344}
+{'seed': 1000, 'diverged_at': None, 'agree': 2000, 'n_steps': 2000, 'n_changed_proposals': 1672, 'maref_accept_changed': 0, 'exact_accept_changed': 0, 'both_accept_nochg': 328}
+{'seed': 1001, 'diverged_at': None, 'agree': 2000, 'n_steps': 2000, 'n_changed_proposals': 1671, 'maref_accept_changed': 0, 'exact_accept_changed': 0, 'both_accept_nochg': 329}
+{'seed': 1002, 'diverged_at': None, 'agree': 2000, 'n_steps': 2000, 'n_changed_proposals': 1668, 'maref_accept_changed': 0, 'exact_accept_changed': 0, 'both_accept_nochg': 332}
+
+Sub-condition diagnostic (seed 42, changed proposals only):
+  ΔV<=0 alone: 0/1656 pass — the Lyapunov condition rejects every changed proposal
+  FSM Gray-adjacency alone: 1656/1656 pass — never binds at this mutation scale
